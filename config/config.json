@@ -1,0 +1,12 @@
+{
+  "raw_data_path": "data/raw/sales_data.csv",
+  "processed_data_path": "data/processed/cleaned_sales_data.csv",
+  "report_path": "reports/analysis_reports.txt",
+  "min_valid_amount": 1
+}
+
+
+
+
+
+
